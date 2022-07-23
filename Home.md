@@ -2,10 +2,10 @@
 
 # GIT d.o.o.
 ## O nama
-                                             GIT d.o.o. je tvrtka sa sjedištem u Varaždinu, poznata po grafici, informatici i trgovini. Njihova vizija ja 
-                                             ostvariti dugoročno poslovanje, kontinuirani razvoj "inovacijama do uspjeha". Misijom ostvaruju nove 
-                                             proizvode, usluge i pametna rješenja kroz nove vrijednosti, kako bi zadovoljili potrebe kupaca i bili što 
-                                             bolji partneri. 
+                                          GIT d.o.o. je tvrtka sa sjedištem u Varaždinu, poznata po grafici, informatici i trgovini. Njihova vizija ja 
+                                          ostvariti dugoročno poslovanje, kontinuirani razvoj "inovacijama do uspjeha". Misijom ostvaruju nove 
+                                          proizvode, usluge i pametna rješenja kroz nove vrijednosti, kako bi zadovoljili potrebe kupaca i bili što 
+                                          bolji partneri. 
 
 ## Organizacijska struktura
 <img src="https://user-images.githubusercontent.com/109806160/180597101-fc300030-b8b4-436e-9706-e1fc54f21c0b.png" width="550" height="250" />
