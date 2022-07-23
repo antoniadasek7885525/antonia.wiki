@@ -6,3 +6,10 @@
                                              ostvariti dugoročno poslovanje, kontinuirani razvoj "inovacijama do uspjeha". Misijom ostvaruju nove 
                                              proizvode, usluge i pametna rješenja kroz nove vrijednosti, kako bi zadovoljili potrebe kupaca i bili što 
                                              bolji partneri. 
+## Organizacijska struktura
+Upravu čini direktor firme Denis Terzić, on ima najveću razinu odgovornosti i zadatak mu je ugovarati nove projekte i poslove. Administracija je zadužena za sve financije u firmi, ona vodi komunikaciju sa svim odjelima. Vodi plaćanje svih računa/troškova firme, računa prema dobavljačima, obračunava plaće, bavi se veleprodajom-izdavanjem računa strankama, mjesečnim strankama, pripremama za školsku sezonu, izrađuje ugovore, usklađuje financijske kartice, vodi kadrovski odjel, izvršava prijave na razne projekte i fondove.
+
+U firmi postoje tri odjela:
+* grafika,
+* informatika,
+* trgovina.
