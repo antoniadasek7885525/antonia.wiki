@@ -2,16 +2,18 @@
 
 # GIT d.o.o.
 ## O nama
-                                     GIT d.o.o. je tvrtka sa sjedištem u Varaždinu, poznata po grafici, informatici i trgovini. Njihova vizija ja 
-                                     ostvariti dugoročno poslovanje, kontinuirani razvoj "inovacijama do uspjeha". Misijom ostvaruju nove 
-                                     proizvode, usluge i pametna rješenja kroz nove vrijednosti, kako bi zadovoljili potrebe kupaca i bili što 
-                                     bolji partneri. 
+GIT d.o.o. je tvrtka sa sjedištem u Varaždinu, poznata po grafici, informatici i trgovini. Njihova vizija ja 
+ostvariti dugoročno poslovanje, kontinuirani razvoj "inovacijama do uspjeha". Misijom ostvaruju nove 
+proizvode, usluge i pametna rješenja kroz nove vrijednosti, kako bi zadovoljili potrebe kupaca i bili što 
+bolji partneri. 
+
 https://drive.google.com/file/d/1Bb4CUy5HD1TFD-5HJQIQcATbBgHyCT5n/view?usp=sharing
 ## Organizacijska struktura
-<img src="https://user-images.githubusercontent.com/109806160/180597101-fc300030-b8b4-436e-9706-e1fc54f21c0b.png" width="650" height="350" align="left" alt="img"/> Upravu čini direktor firme Denis Terzić, on ima najveću razinu odgovornosti i zadatak mu je ugovarati nove projekte i poslove. Administracija je zadužena za sve financije u firmi, ona vodi komunikaciju sa svim odjelima. Vodi plaćanje svih računa/troškova firme, računa prema dobavljačima, obračunava plaće, bavi se veleprodajom-izdavanjem računa strankama, mjesečnim strankama, pripremama za školsku sezonu, izrađuje ugovore, usklađuje financijske kartice, vodi kadrovski odjel, izvršava prijave na razne projekte i fondove. U GIT-u postoje tri odjela, a su trgovina, grafika i informatika. Trgovina (knjižara) funkcionira kao maloprodaja robe i usluga, koje odrađuju ostali odjeli. Ona zaprima narudžbe za ostale odjele. Grafika zaprima narudžbe preko različitih kanala, na temelju zaprimljene narudžbe zaprima radne naloge, na temelju radnih naloga se izrađuju grafička rješenja. Nakon toga se izrađuju krajnji proizvodi i radni nalog se daje na fakturiranje. Informatika funkcionira kao interni odjel, koji radi na projektima. 
-
+<img src="https://user-images.githubusercontent.com/109806160/180597101-fc300030-b8b4-436e-9706-e1fc54f21c0b.png" width="650" height="350" align="left" alt="img"/> Upravu čini direktor firme Denis Terzić, on ima najveću razinu odgovornosti i zadatak mu je ugovarati nove projekte i poslove. Administracija je zadužena za sve financije u firmi, ona vodi komunikaciju sa svim odjelima. Vodi plaćanje svih računa/troškova firme, računa prema dobavljačima, obračunava plaće, bavi se veleprodajom-izdavanjem računa strankama, mjesečnim strankama, pripremama za školsku sezonu, izrađuje ugovore, usklađuje financijske kartice, vodi kadrovski odjel, izvršava prijave na razne projekte i fondove. U GIT-u postoje tri odjela, a su trgovina, grafika i informatika. Trgovina (knjižara) funkcionira kao maloprodaja robe i usluga, koje odrađuju ostali odjeli. Ona zaprima narudžbe za ostale odjele.  Informatika funkcionira kao interni odjel, koji radi na projektima. 
 <br clear="left"/>
-### Grafika
+
+## Grafika
+Grafika zaprima narudžbe preko različitih kanala, nakon zaprimljene narudžbe zaprima radne naloge, te na temelju radnih naloga se izrađuju grafička rješenja. Nakon toga se izrađuju krajnji proizvodi i radni nalog se daje na fakturiranje. Grafika se bavi izradom letaka, posjetnica, cjenika, tisaka velikih formata, uv tiska na različite materijale, naljepnica.
 
 
 ## Trgovina
