@@ -1,4 +1,4 @@
-<img src="https://user-images.githubusercontent.com/109806160/180463722-0a04f0ba-fb8b-45e0-8099-a78a8cc6fdf3.jpg" align="left" width="300" height="150" />
+<img src="https://user-images.githubusercontent.com/109806160/180463722-0a04f0ba-fb8b-45e0-8099-a78a8cc6fdf3.jpg" align="left" width="500" height="250" />
 
 # GIT d.o.o.
 ## O nama
