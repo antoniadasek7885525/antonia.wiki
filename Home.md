@@ -15,10 +15,19 @@ https://drive.google.com/file/d/1Bb4CUy5HD1TFD-5HJQIQcATbBgHyCT5n/view?usp=shari
 ## Grafika
 Grafika zaprima narudžbe preko različitih kanala, nakon zaprimljene narudžbe zaprima radne naloge, te na temelju radnih naloga se izrađuju grafička rješenja. Nakon toga se izrađuju krajnji proizvodi i radni nalog se daje na fakturiranje. Grafika se bavi izradom letaka, posjetnica, cjenika, tisaka velikih formata, uv tiska na različite materijale, naljepnica.
 
-<img src="https://user-images.githubusercontent.com/109806160/180764494-973eda5c-ea11-44d1-b806-48a2a7eaeba4.jpg" align="left" width="300" height="400"/>
-<img src="https://user-images.githubusercontent.com/109806160/180766760-18648023-220d-4f5f-a231-8d580722a267.jpg" align="centre" width=500" height="400"/>
+<img src="https://user-images.githubusercontent.com/109806160/180764494-973eda5c-ea11-44d1-b806-48a2a7eaeba4.jpg" align="left" width="250" height="350"/>
+<img src="https://user-images.githubusercontent.com/109806160/180766760-18648023-220d-4f5f-a231-8d580722a267.jpg" align="centre" width="250" height="300"/>
 <br clear="left"/>
-<img src="https://user-images.githubusercontent.com/109806160/180768360-7087a7b0-0556-4ad6-b864-44b885421cd3.jpg" align="right" width="500" height="400"/>
+<img src="https://user-images.githubusercontent.com/109806160/180768360-7087a7b0-0556-4ad6-b864-44b885421cd3.jpg" align="right" width="250" height="300"/>
+
+
+
+
+
+
+
+
+
 
 
 ## Trgovina
