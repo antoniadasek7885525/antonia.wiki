@@ -15,12 +15,13 @@ https://drive.google.com/file/d/1Bb4CUy5HD1TFD-5HJQIQcATbBgHyCT5n/view?usp=shari
 ## Grafika
 Grafika zaprima narudžbe preko različitih kanala, nakon zaprimljene narudžbe zaprima radne naloge, te na temelju radnih naloga se izrađuju grafička rješenja. Nakon toga se izrađuju krajnji proizvodi i radni nalog se daje na fakturiranje. Grafika se bavi izradom letaka, posjetnica, cjenika, tisaka velikih formata, uv tiska na različite materijale, naljepnica.
 
+<img src="https://user-images.githubusercontent.com/109806160/180764494-973eda5c-ea11-44d1-b806-48a2a7eaeba4.jpg" width="300" height="400"/>
+
 
 ## Trgovina
 
 <img src="https://user-images.githubusercontent.com/109806160/180712600-a3af559c-c567-4107-b1d4-0ae5f85e44ff.JPG" align="left" width="390" height="230"/>
-<img src="https://user-images.githubusercontent.com/109806160/180716932-8978ae10-7e0e-4465-9ca6-e0e65916f3d7.JPG" align="centre" width="390" height=230"/>
-<img src="https://user-images.githubusercontent.com/109806160/180717643-81103462-757f-42e0-b349-865a32351ed7.jpg" align="right" width="390" height="230"/>
+
 
 Uz knjižaru kod Varaždinskog starog grada svoje usluge i proizvode nudimo preko nekoliko web shopova: 
 * https://git.hr/
