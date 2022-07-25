@@ -11,7 +11,7 @@ https://drive.google.com/file/d/1Bb4CUy5HD1TFD-5HJQIQcATbBgHyCT5n/view?usp=shari
 
 ## Organizacijska struktura
 
-<img src="https://user-images.githubusercontent.com/109806160/180834877-b9b5c90b-b2e8-4a7c-bfe1-ee6eeed4b5ca.png" width="670" height="350" align="left" alt="img"/> Upravu čini direktor firme Denis Terzić, on ima najveću razinu odgovornosti i zadatak mu je ugovarati nove projekte i poslove. Administracija je zadužena za sve financije u firmi, ona vodi komunikaciju sa svim odjelima. Vodi plaćanje svih računa/troškova firme, računa prema dobavljačima, obračunava plaće, bavi se veleprodajom-izdavanjem računa strankama, mjesečnim strankama, pripremama za školsku sezonu, izrađuje ugovore, usklađuje financijske kartice, vodi kadrovski odjel, izvršava prijave na razne projekte i fondove. U GIT-u postoje tri odjela, a to su grafika, trgovina, laser informatika. Informatika funkcionira kao interni odjel, koji radi na projektima. 
+<img src="https://user-images.githubusercontent.com/109806160/180834877-b9b5c90b-b2e8-4a7c-bfe1-ee6eeed4b5ca.png" width="670" height="350" align="left" alt="img"/> Upravu čini direktor firme Denis Terzić, on ima najveću razinu odgovornosti i zadatak mu je ugovarati nove projekte i poslove. Administracija je zadužena za sve financije u firmi, ona vodi komunikaciju sa svim odjelima. Vodi plaćanje svih računa/troškova firme, računa prema dobavljačima, obračunava plaće, bavi se veleprodajom-izdavanjem računa strankama, mjesečnim strankama, pripremama za školsku sezonu, izrađuje ugovore, usklađuje financijske kartice, vodi kadrovski odjel, izvršava prijave na razne projekte i fondove. U GIT-u postoje tri odjela, a to su grafika, trgovina, laser informatika. 
 <br clear="left"/>
 
 ## Grafika
@@ -36,4 +36,5 @@ U odjel trgovine spada knjižara koja funkcionira kao maloprodaja robe i usluga,
 <img src="https://user-images.githubusercontent.com/109806160/180781769-eb2a302a-911e-472a-bb19-72a5597d5a23.png" align="centre" width="350" height"150"/>
 <img src="https://user-images.githubusercontent.com/109806160/180837833-64078fa8-8a14-45aa-be14-f94e04879fb9.png" align="right" width="400" height="350"/>
 
-
+## Informatika(projekti)
+Informatika funkcionira kao interni odjel, koji radi na projektima. 
