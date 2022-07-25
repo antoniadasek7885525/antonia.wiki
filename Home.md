@@ -15,9 +15,13 @@ https://drive.google.com/file/d/1Bb4CUy5HD1TFD-5HJQIQcATbBgHyCT5n/view?usp=shari
 ## Grafika
 Grafika zaprima narudžbe preko različitih kanala, nakon zaprimljene narudžbe zaprima radne naloge, te na temelju radnih naloga se izrađuju grafička rješenja. Nakon toga se izrađuju krajnji proizvodi i radni nalog se daje na fakturiranje. Grafika se bavi izradom letaka, posjetnica, cjenika, tisaka velikih formata, uv tiska na različite materijale, naljepnica.
 
-<img src="https://user-images.githubusercontent.com/109806160/180764494-973eda5c-ea11-44d1-b806-48a2a7eaeba4.jpg" align="left" width="270" height="450"/>
-<img src="https://user-images.githubusercontent.com/109806160/180766760-18648023-220d-4f5f-a231-8d580722a267.jpg" align="centre" width="450" height="450"/>
+<img src="https://user-images.githubusercontent.com/109806160/180764494-973eda5c-ea11-44d1-b806-48a2a7eaeba4.jpg" align="left" width="290" height="450"/>
+<img src="https://user-images.githubusercontent.com/109806160/180766760-18648023-220d-4f5f-a231-8d580722a267.jpg" align="centre" width="440" height="440"/>
 <img src="https://user-images.githubusercontent.com/109806160/180768360-7087a7b0-0556-4ad6-b864-44b885421cd3.jpg" align="right" width="450" height="450"/>
 
 ## Laser
 Odjel lasera funkcionira isto kao i grafika. Izrađuju se pečati, rade se gravure na drvo, staklo, čaše, izrađuju se inventarni brojevi, pločice, izrada natpisnih tabli.
+
+<img src="https://user-images.githubusercontent.com/109806160/180773679-2c70c1df-e6cb-4703-963f-b6a65f6e7f14.jpg" align="left" width="390" height="250"/>
+<img src="https://user-images.githubusercontent.com/109806160/180773856-32b019be-bc1c-48a1-91f3-18aa6b572a17.JPG" align="centre" width="390" height="250"/>
+<img src="https://user-images.githubusercontent.com/109806160/180774021-6e847b50-9baf-43dd-b9b4-3081a8dcc903.JPG" align="right" width="390" height="250"/>
