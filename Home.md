@@ -19,4 +19,7 @@
 <img src="https://user-images.githubusercontent.com/109806160/180717643-81103462-757f-42e0-b349-865a32351ed7.jpg" align="right" width="390" height="230"/>
 
 Uz knjižaru kod Varaždinskog starog grada svoje usluge i proizvode nudimo preko nekoliko web shopova: 
-* 
+* https://git.hr/
+* https://pecati.com/
+* https://maturantskemajice.com/
+* https://creative-popups.com/
