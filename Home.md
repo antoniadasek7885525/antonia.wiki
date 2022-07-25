@@ -17,3 +17,5 @@ U firmi postoje tri odjela:
 * grafika,
 * informatika,
 * trgovina.
+
+<img src="https://user-images.githubusercontent.com/109806160/180709952-e3c2c62d-b6f6-4614-ad34-4022db6f8810.JPG" align=right" width="400" height="200"/>
