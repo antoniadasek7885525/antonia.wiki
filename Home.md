@@ -9,7 +9,7 @@ bolji partneri.
 
 https://drive.google.com/file/d/1Bb4CUy5HD1TFD-5HJQIQcATbBgHyCT5n/view?usp=sharing
 ## Organizacijska struktura
-<img src="https://user-images.githubusercontent.com/109806160/180597101-fc300030-b8b4-436e-9706-e1fc54f21c0b.png" width="650" height="350" align="left" alt="img"/> Upravu čini direktor firme Denis Terzić, on ima najveću razinu odgovornosti i zadatak mu je ugovarati nove projekte i poslove. Administracija je zadužena za sve financije u firmi, ona vodi komunikaciju sa svim odjelima. Vodi plaćanje svih računa/troškova firme, računa prema dobavljačima, obračunava plaće, bavi se veleprodajom-izdavanjem računa strankama, mjesečnim strankama, pripremama za školsku sezonu, izrađuje ugovore, usklađuje financijske kartice, vodi kadrovski odjel, izvršava prijave na razne projekte i fondove. U GIT-u postoje tri odjela, a to su grafika, trgovina, laser informatika. Trgovina (knjižara) funkcionira kao maloprodaja robe i usluga, koje odrađuju ostali odjeli. Ona zaprima narudžbe za ostale odjele.  Informatika funkcionira kao interni odjel, koji radi na projektima. 
+<img src="https://user-images.githubusercontent.com/109806160/180597101-fc300030-b8b4-436e-9706-e1fc54f21c0b.png" width="650" height="350" align="left" alt="img"/> Upravu čini direktor firme Denis Terzić, on ima najveću razinu odgovornosti i zadatak mu je ugovarati nove projekte i poslove. Administracija je zadužena za sve financije u firmi, ona vodi komunikaciju sa svim odjelima. Vodi plaćanje svih računa/troškova firme, računa prema dobavljačima, obračunava plaće, bavi se veleprodajom-izdavanjem računa strankama, mjesečnim strankama, pripremama za školsku sezonu, izrađuje ugovore, usklađuje financijske kartice, vodi kadrovski odjel, izvršava prijave na razne projekte i fondove. U GIT-u postoje tri odjela, a to su grafika, trgovina, laser informatika. Informatika funkcionira kao interni odjel, koji radi na projektima. 
 <br clear="left"/>
 
 ## Grafika
@@ -27,4 +27,6 @@ Odjel lasera funkcionira isto kao i grafika. Izrađuju se pečati, rade se gravu
 <img src="https://user-images.githubusercontent.com/109806160/180774021-6e847b50-9baf-43dd-b9b4-3081a8dcc903.JPG" align="right" width="390" height="250"/>
 
 ## Trgovina
+
 U odjel trgovine spada knjižara koja nudi veliki asortiman školskog i uredskog pribora.
+<img src="https://user-images.githubusercontent.com/109806160/180775267-771d98c4-6a5f-4f33-b502-274cbe58b363.JPG" align="left" width="400" height="250"/>
