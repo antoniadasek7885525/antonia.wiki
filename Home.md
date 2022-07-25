@@ -22,7 +22,7 @@ Grafika zaprima narudžbe preko različitih kanala, nakon zaprimljene narudžbe 
 <img src="https://user-images.githubusercontent.com/109806160/180768360-7087a7b0-0556-4ad6-b864-44b885421cd3.jpg" align="right" width="440" height="440"/>
 
 ## Laser
-Odjel lasera funkcionira isto kao i grafika. Izrađuju se pečati, rade se gravure na drvo, staklo, čaše, izrađuju se inventarni brojevi, pločice, izrada natpisnih tabli.
+Odjel lasera funkcionira isto kao i grafika. Izrađuju se pečati, rade se gravure na drvo, staklo, čaše, izrađuju se inventarni brojevi, pločice, natpisnih tabli, pločica za sandučiće i vrata, pop-up čestitke.
 
 <img src="https://user-images.githubusercontent.com/109806160/180773679-2c70c1df-e6cb-4703-963f-b6a65f6e7f14.jpg" align="left" width="390" height="250"/>
 <img src="https://user-images.githubusercontent.com/109806160/180773856-32b019be-bc1c-48a1-91f3-18aa6b572a17.JPG" align="centre" width="390" height="250"/>
@@ -33,3 +33,5 @@ Odjel lasera funkcionira isto kao i grafika. Izrađuju se pečati, rade se gravu
 U odjel trgovine spada knjižara koja funkcionira kao maloprodaja robe i usluga, koje odrađuju ostali odjeli. Ona zaprima narudžbe za ostale odjele. U svom asortimanu ima: torbe, ruksake, pernice, sitni uredski pribor, pisaći pribor, tiskanice, kuverte, role papire, tehniku i pribor. 
 
 <img src="https://user-images.githubusercontent.com/109806160/180775267-771d98c4-6a5f-4f33-b502-274cbe58b363.JPG" align="left" width="400" height="250"/>
+<img src="https://user-images.githubusercontent.com/109806160/180781769-eb2a302a-911e-472a-bb19-72a5597d5a23.png" align="centre" width="400" height"250"/>
+
