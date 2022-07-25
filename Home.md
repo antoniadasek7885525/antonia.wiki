@@ -18,24 +18,5 @@ Grafika zaprima narudžbe preko različitih kanala, nakon zaprimljene narudžbe 
 <img src="https://user-images.githubusercontent.com/109806160/180764494-973eda5c-ea11-44d1-b806-48a2a7eaeba4.jpg" align="left" width="250" height="350"/>
 <img src="https://user-images.githubusercontent.com/109806160/180766760-18648023-220d-4f5f-a231-8d580722a267.jpg" align="centre" width="250" height="300"/>
 <br clear="left"/>
-<img src="https://user-images.githubusercontent.com/109806160/180768360-7087a7b0-0556-4ad6-b864-44b885421cd3.jpg" align="right" width="250" height="300"/>
+<img src="https://user-images.githubusercontent.com/109806160/180768360-7087a7b0-0556-4ad6-b864-44b885421cd3.jpg" align="right" width="400" height="250"/>
 
-
-
-
-
-
-
-
-
-
-
-## Trgovina
-<img src="https://user-images.githubusercontent.com/109806160/180712600-a3af559c-c567-4107-b1d4-0ae5f85e44ff.JPG" align="right" width="390" height="230"/>
-
-
-Uz knjižaru kod Varaždinskog starog grada svoje usluge i proizvode nudimo preko nekoliko web shopova: 
-* https://git.hr/
-* https://pecati.com/
-* https://maturantskemajice.com/
-* https://creative-popups.com/
