@@ -18,3 +18,5 @@
 <img src="https://user-images.githubusercontent.com/109806160/180716932-8978ae10-7e0e-4465-9ca6-e0e65916f3d7.JPG" align="centre" width="390" height=230"/>
 <img src="https://user-images.githubusercontent.com/109806160/180717643-81103462-757f-42e0-b349-865a32351ed7.jpg" align="right" width="390" height="230"/>
 
+Uz knjižaru kod Varaždinskog starog grada svoje usluge i proizvode nudimo preko nekoliko web shopova: 
+* 
