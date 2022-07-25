@@ -28,5 +28,5 @@ Odjel lasera funkcionira isto kao i grafika. Izrađuju se pečati, rade se gravu
 
 ## Trgovina
 
-U odjel trgovine spada knjižara koja nudi veliki asortiman školskog i uredskog pribora.
+U odjel trgovine spada knjižara koja funkcionira kao maloprodaja robe i usluga, koje odrađuju ostali odjeli. Ona zaprima narudžbe za ostale odjele. U svom asortimanu ima: torbe, ruksake, pernice, sitni uredski pribor, pisaći pribor, tiskanice, kuverte, role papire, tehniku i pribor. 
 <img src="https://user-images.githubusercontent.com/109806160/180775267-771d98c4-6a5f-4f33-b502-274cbe58b363.JPG" align="left" width="400" height="250"/>
