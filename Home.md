@@ -7,7 +7,6 @@ ostvariti dugoročno poslovanje, kontinuirani razvoj "inovacijama do uspjeha". M
 proizvode, usluge i pametna rješenja kroz nove vrijednosti, kako bi zadovoljili potrebe kupaca i bili što 
 bolji partneri. 
 
-https://drive.google.com/file/d/1Bb4CUy5HD1TFD-5HJQIQcATbBgHyCT5n/view?usp=sharing
 
 ## Organizacijska struktura
 
