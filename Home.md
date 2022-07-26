@@ -37,4 +37,7 @@ U odjel trgovine spada knjižara koja funkcionira kao maloprodaja robe i usluga,
 <img src="https://user-images.githubusercontent.com/109806160/180837833-64078fa8-8a14-45aa-be14-f94e04879fb9.png" align="right" width="400" height="350"/>
 
 ## Informatika(projekti)
-Informatika funkcionira kao interni odjel, koji radi na projektima. 
+Informatika funkcionira kao interni odjel, koji radi na projektima. U nastavku je prikazan izgled aplikacije UniQ i SEND2Pay
+
+<img src="https://user-images.githubusercontent.com/109806160/180975871-5d618bf5-5731-4379-aaef-6b9bebeb614f.png" align="left" width="570" height="650" />
+<img src="https://user-images.githubusercontent.com/109806160/180975898-3910d69b-1052-4f48-864c-d8a1bfaedcd1.jpeg" align="centre" width="450" height="770" />
